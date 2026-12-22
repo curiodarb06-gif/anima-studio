@@ -1,0 +1,27 @@
+{
+  "name": "video-3d-2d",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "montar": "node scripts/montar.mjs",
+    "rascunho": "remotion render src/index.ts Lucas out/rascunho.mp4 --scale=0.5 --concurrency=2 --timeout=180000",
+    "final": "remotion render src/index.ts Lucas out/lucas_final.mp4 --concurrency=2 --timeout=180000",
+    "start": "remotion studio",
+    "render": "remotion render src/index.ts Cena3D out/cena3d.mp4",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "^4.0.551",
+    "@remotion/three": "^4.0.551",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2"
+  }
+}
